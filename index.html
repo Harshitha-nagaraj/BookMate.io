@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookMate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <h1>BookMate</h1>
+    </div>
+
+    <div class="container">
+        <div class="book-container">
+          <h2>To Kill a Mockingbird</h2>  
+          <h3>Harper Lee</h3>
+          <p>A classic novel set in the American South during the 1930s. It explores racial injustice, morality,
+             and compassion through the eyes of a child,
+             Scout Finch, whose father, Atticus, is a lawyer defending a Black man wrongly accused of a crime</p>
+             <button>Delete</button>
+
+        </div>
+        <div class="book-container">
+          <h2>The Alchemist</h2>  
+          <h3>Paulo Coelho</h3>
+          <p>A philosophical novel about a young shepherd, Santiago,
+             who goes on a journey to find treasure but ends up discovering 
+             deeper truths about dreams, destiny, and self-discovery.Set in the Roaring Twenties,
+             </p>
+             <button class="delete-btn">Delete</button>
+             
+        </div>
+    </div>
+
+    <div class="popupoverlay"></div>
+
+
+    <div class="popup-box">
+        <h2 style="margin-left: 5px;">Add Book</h2>
+        <form >
+            <input type="text" class="p1" placeholder="Book Title" id="book-title-input">
+            <input type="text" class="p2" placeholder="Book Author" id="book-author-input">
+            <textarea style="margin-right: 35px; font-size: 16px;" placeholder="Short Description" id="book-description-input"></textarea>
+            <button id="add-book">Add</button>
+            <button id="cancel-popup">Cancel</button>
+        </form>
+    </div>
+
+    <button class = "add-button" id="add-popup-button">+</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
